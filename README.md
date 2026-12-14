@@ -1,2 +1,2 @@
-# Full_stak
+# Full_stack
 my personal portfolio
