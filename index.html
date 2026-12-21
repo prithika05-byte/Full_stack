@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Record Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Record Explorer</h1>
+        <p>Manage Student Records Easily</p>
+    </header>
+
+    <main>
+
+        <section class="form-section">
+            <h2>Add Student</h2>
+
+            <input type="text" id="studentName"
+                   placeholder="Enter Student Name">
+
+            <input type="text" id="subject"
+                   placeholder="Enter Subject">
+
+            <input type="number" id="mark"
+                   placeholder="Enter Mark">
+
+            <button id="addBtn">Add Student</button>
+        </section>
+
+        <section class="summary">
+            <div>
+                <h3>Total Students</h3>
+                <p id="totalStudents">0</p>
+            </div>
+
+            <div>
+                <h3>Average Mark</h3>
+                <p id="averageMark">0</p>
+            </div>
+
+            <div>
+                <h3>Highest Mark</h3>
+                <p id="highestMark">0</p>
+            </div>
+        </section>
+
+        <section class="records">
+            <h2>Student Records</h2>
+
+            <input type="text" id="searchInput"
+                   placeholder="Search student or subject">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Subject</th>
+                        <th>Mark</th>
+                        <th>Grade</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="studentTable">
+                </tbody>
+            </table>
+        </section>
+
+        <section class="file-section">
+            <h2>File Handling</h2>
+
+            <button id="exportBtn">Export JSON</button>
+
+            <label for="importFile">Import JSON</label>
+            <input type="file" id="importFile"
+                   accept=".json,application/json">
+
+            <button id="resetBtn">Reset Data</button>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
